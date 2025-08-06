@@ -1,40 +1,12 @@
-Student Management System (React App)
-This is a basic Student Management System built with React. 
-It allows users to view a list of students and add new students with their respective details (name, age, and marks).
+# React + Vite
 
- **Features**
-View a list of students
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Add a new student to the list
+Currently, two official plugins are available:
 
-Uses React useState for state management
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-Components organized for clarity and scalability
-**src/│**
-├── App.js               # Main application component
-├── StudentList.js       # Displays the list of students
-├── AddStudentForm.js    # Form component to add a new student
+## Expanding the ESLint configuration
 
-**App.js**
-
-Maintains the list of students in the state using useState.
-
-Provides a function addStudent to add a new student with a unique ID.
-
-Renders:
-
-<AddStudentForm />: to add new students.
-
-<StudentList />: to display the list of current students.
-
-**Dependencies**
-React (via Create React App)
-
-JavaScript (ES6+)
-
-**Future Enhancements**
-Edit and delete functionality for student entries
-
-Validation for input fields
-
-Persist data using local storage or a backend
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
